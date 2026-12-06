@@ -5302,6 +5302,14 @@ Object.assign(evidence['Characterisation & character development'].negative, {
  [gero79876]:['summary','They felt the film softened Ravana’s characterization by reducing the brutality and sexual violence associated with him in Valmiki’s text.']
 });
 
+// Newly verified firsthand audience reaction from Reddit, posted 5 December 2026.
+const ragedwithfire = 'Ragedwithfire (Reddit)';
+sources.push([ragedwithfire,'Reddit · firsthand audience reaction after watching in IMAX · posted 5 December 2026 · version not stated','https://www.reddit.com/r/RamayanaTheFilm/comments/1ydfsa6/people_who_are_hating_this_movie_probably_are/']);
+data.find(x=>x.topic==='VFX overall').positive.push(ragedwithfire);
+Object.assign(evidence['VFX overall'].positive, {
+ [ragedwithfire]:['summary','They said the IMAX VFX looked competitive with Hollywood effects, despite criticism that it looked AI-generated.']
+});
+
 render();
 renderSources();
 </script>
