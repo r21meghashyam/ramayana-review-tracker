@@ -5289,6 +5289,19 @@ Object.assign(evidence['Background score'].positive, {
  [criticlessCast]:['summary','They praised the score as epic and effective, while noting only occasional hints of Hans Zimmer’s style.']
 });
 
+// Newly verified firsthand audience feedback from Reddit, posted 4 December 2026.
+const gero79876 = 'Gero79876 (Reddit)';
+sources.push([gero79876,'Reddit · firsthand audience review · watched in IMAX with family · rated 9/10 · posted 4 December 2026 · version not stated','https://www.reddit.com/r/TeenHimIndia/comments/1yc7vmf/op_ne_aaj_ramayan_dekha/']);
+for (const [topic,sentiment] of [
+ ['Storyline','negative'],['Characterisation & character development','negative']
+]) data.find(x=>x.topic===topic)[sentiment].push(gero79876);
+Object.assign(evidence['Storyline'].negative, {
+ [gero79876]:['summary','They felt the screenplay could have been better.']
+});
+Object.assign(evidence['Characterisation & character development'].negative, {
+ [gero79876]:['summary','They felt the film softened Ravana’s characterization by reducing the brutality and sexual violence associated with him in Valmiki’s text.']
+});
+
 render();
 renderSources();
 </script>
