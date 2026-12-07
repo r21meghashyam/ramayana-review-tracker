@@ -5310,6 +5310,50 @@ Object.assign(evidence['VFX overall'].positive, {
  [ragedwithfire]:['summary','They said the IMAX VFX looked competitive with Hollywood effects, despite criticism that it looked AI-generated.']
 });
 
+// Newly verified firsthand Letterboxd audience reviews, watched 6 December 2026.
+const awesomeNerd = 'awesome_nerd (Letterboxd)';
+const anushkaWatching = 'Anushkawatching (Letterboxd)';
+const rexiii = 'rexiii (Letterboxd)';
+const govindSuseel = 'govindsuseel (Letterboxd)';
+sources.push(
+ [awesomeNerd,'Letterboxd · firsthand audience review · watched 6 December 2026 · version not stated','https://letterboxd.com/awesome_nerd/film/ramayana-rise-of-a-legend/'],
+ [anushkaWatching,'Letterboxd · firsthand audience review · watched 6 December 2026 · version not stated','https://letterboxd.com/anushkawatching/film/ramayana-rise-of-a-legend/'],
+ [rexiii,'Letterboxd · firsthand audience review · watched 6 December 2026 · version not stated','https://letterboxd.com/rexiii/film/ramayana-rise-of-a-legend/'],
+ [govindSuseel,'Letterboxd · firsthand audience review · watched 6 December 2026 · version not stated','https://letterboxd.com/govindsuseel/film/ramayana-rise-of-a-legend/']
+);
+for (const [topic,sentiment,reviewer] of [
+ ['Storyline','negative',awesomeNerd],['Characterisation & character development','negative',awesomeNerd],['VFX overall','positive',awesomeNerd],
+ ['Yash as Ravana','positive',anushkaWatching],['VFX overall','positive',anushkaWatching],['Background score','positive',anushkaWatching],
+ ['VFX overall','positive',rexiii],
+ ['VFX overall','positive',govindSuseel],['Ranbir as Rama','negative',govindSuseel],['Sai Pallavi as Sita','negative',govindSuseel],['Yash as Ravana','positive',govindSuseel],['Storyline','negative',govindSuseel]
+]) data.find(x=>x.topic===topic)[sentiment].push(reviewer);
+Object.assign(evidence['Storyline'].negative, {
+ [awesomeNerd]:['summary','They felt the plot needed more development and nuance.'],
+ [govindSuseel]:['summary','They felt the film ended abruptly.']
+});
+Object.assign(evidence['Characterisation & character development'].negative, {
+ [awesomeNerd]:['summary','They said the film needed more character development.']
+});
+Object.assign(evidence['VFX overall'].positive, {
+ [awesomeNerd]:['summary','They praised the visuals.'],
+ [anushkaWatching]:['summary','They praised the CGI and visual effects.'],
+ [rexiii]:['summary','They praised the VFX alongside the costume and design work.'],
+ [govindSuseel]:['summary','They called the visuals awesome.']
+});
+Object.assign(evidence['Yash as Ravana'].positive, {
+ [anushkaWatching]:['summary','They named Yash’s Ravana among their favourite portrayals.'],
+ [govindSuseel]:['summary','They said Ravana stole the show and praised his energy.']
+});
+Object.assign(evidence['Background score'].positive, {
+ [anushkaWatching]:['summary','They praised Hans Zimmer and A. R. Rahman’s score.']
+});
+Object.assign(evidence['Ranbir as Rama'].negative, {
+ [govindSuseel]:['summary','They were not persuaded by Ranbir Kapoor as Ram.']
+});
+Object.assign(evidence['Sai Pallavi as Sita'].negative, {
+ [govindSuseel]:['summary','They were not persuaded by Sai Pallavi as Sita.']
+});
+
 render();
 renderSources();
 </script>
