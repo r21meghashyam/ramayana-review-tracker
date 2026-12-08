@@ -5378,6 +5378,85 @@ Object.assign(evidence['VFX overall'].negative, {
  [jigarC]:['summary','They felt the VFX stumbled a little in places, while saying the flaws were not extensive.']
 });
 
+// Newly surfaced firsthand Letterboxd audience reviews, watched 6–8 December 2026.
+const lbTyler = 'Tylerdurden1210 (Letterboxd)';
+const lbSnickersnee = 'snickersnee (Letterboxd)';
+const lbTanish = 'Tanish Mohanty (Letterboxd)';
+const lbSoyin = 'soyreuw (Letterboxd)';
+const lbTensors = 'my_ _tensors (Letterboxd)';
+const lbAnh = 'Anh_Nguyen (Letterboxd)';
+const lbArun = 'arunmalavan (Letterboxd)';
+const lbNn95 = 'Nn95 (Letterboxd)';
+const lbGopal = '_s.kutinraq_ (Letterboxd)';
+sources.push(
+ [lbTyler,'Letterboxd · firsthand audience review · watched 8 December 2026 · version not stated','https://letterboxd.com/film/ramayana-rise-of-a-legend/reviews/page/2/'],
+ [lbSnickersnee,'Letterboxd · firsthand audience review · watched 6 December 2026 · version not stated','https://letterboxd.com/snickersnee/film/ramayana-rise-of-a-legend/'],
+ [lbTanish,'Letterboxd · firsthand audience review · watched 8 December 2026 · version not stated','https://letterboxd.com/film/ramayana-rise-of-a-legend/reviews/page/2/'],
+ [lbSoyin,'Letterboxd · firsthand audience review · watched 8 December 2026 · version not stated','https://letterboxd.com/film/ramayana-rise-of-a-legend/reviews/page/2/'],
+ [lbTensors,'Letterboxd · firsthand audience review · watched 8 December 2026 · version not stated','https://letterboxd.com/film/ramayana-rise-of-a-legend/reviews/page/2/'],
+ [lbAnh,'Letterboxd · firsthand audience review · watched 8 December 2026 · explicitly discusses the English version','https://letterboxd.com/film/ramayana-rise-of-a-legend/reviews/page/2/'],
+ [lbArun,'Letterboxd · firsthand audience review · watched 8 December 2026 · version not stated','https://letterboxd.com/film/ramayana-rise-of-a-legend/reviews/page/2/'],
+ [lbNn95,'Letterboxd · firsthand audience review · watched 8 December 2026 · version not stated','https://letterboxd.com/film/ramayana-rise-of-a-legend/reviews/page/2/'],
+ [lbGopal,'Letterboxd · firsthand audience review · watched 8 December 2026 · version not stated','https://letterboxd.com/film/ramayana-rise-of-a-legend/reviews/page/2/']
+);
+for (const [topic,sentiment,reviewer] of [
+ ['VFX overall','positive',lbTyler],['Yash as Ravana','positive',lbTyler],
+ ['Background score','positive',lbSnickersnee],
+ ['VFX overall','positive',lbTanish],['VFX overall','negative',lbTanish],['Characterisation & character development','positive',lbTanish],
+ ['Storyline','positive',lbSoyin],
+ ['Storyline','positive',lbTensors],['Characterisation & character development','positive',lbTensors],['VFX overall','positive',lbTensors],
+ ['Runtime & pacing','negative',lbAnh],['Action & choreography','positive',lbAnh],['VFX overall','positive',lbAnh],
+ ['Storyline','negative',lbArun],['VFX overall','positive',lbArun],['Background score','positive',lbArun],['Yash as Ravana','positive',lbArun],
+ ['Storyline','negative',lbNn95],['Ranbir as Rama','positive',lbNn95],['Sai Pallavi as Sita','positive',lbNn95],
+ ['Storyline','positive',lbGopal],['Characterisation & character development','positive',lbGopal],['VFX overall','positive',lbGopal]
+]) data.find(x=>x.topic===topic)[sentiment].push(reviewer);
+Object.assign(evidence['VFX overall'].positive, {
+ [lbTyler]:['summary','They singled out the VFX and production design for praise.'],
+ [lbTanish]:['summary','They praised the VFX work, while noting it could be slightly better.'],
+ [lbTensors]:['summary','They said the detailed work had raised the level of Indian VFX.'],
+ [lbAnh]:['summary','They praised the visual effects, saying they helped deliver the film’s large-scale spectacle in the English version.'],
+ [lbArun]:['summary','They called the film visually great.'],
+ [lbGopal]:['summary','They praised the visuals, careful details and world-building.']
+});
+Object.assign(evidence['VFX overall'].negative, {
+ [lbTanish]:['summary','They said the VFX could be slightly better.']
+});
+Object.assign(evidence['Yash as Ravana'].positive, {
+ [lbTyler]:['summary','They specifically praised Raavan.'],
+ [lbArun]:['summary','They said Yash was really good.']
+});
+Object.assign(evidence['Background score'].positive, {
+ [lbSnickersnee]:['summary','They said the music was amazing.'],
+ [lbArun]:['summary','They described the music as good.']
+});
+Object.assign(evidence['Storyline'].positive, {
+ [lbSoyin]:['summary','They praised the film’s world-building and said it made them excited for the next Diwali installment.'],
+ [lbTensors]:['summary','They particularly liked the second half.'],
+ [lbGopal]:['summary','They said the film’s emotional intent worked, drawing them into the characters.']
+});
+Object.assign(evidence['Storyline'].negative, {
+ [lbArun]:['summary','They found the screenplay flat and unengaging.'],
+ [lbNn95]:['summary','They felt some story changes made for cinematic drama went a little over the top.']
+});
+Object.assign(evidence['Characterisation & character development'].positive, {
+ [lbTanish]:['summary','They felt the cast fit their roles well.'],
+ [lbTensors]:['summary','They praised the performances as nuanced.'],
+ [lbNn95]:['summary','They praised Ranbir Kapoor and Sai Pallavi, particularly her portrayal of a distinctive Sita.'],
+ [lbGopal]:['summary','They said the film successfully drew them into its characters.']
+});
+Object.assign(evidence['Ranbir as Rama'].positive, {
+ [lbNn95]:['summary','They said Ranbir Kapoor nailed his role.']
+});
+Object.assign(evidence['Sai Pallavi as Sita'].positive, {
+ [lbNn95]:['summary','They praised her for bringing a distinctive version of Sita to the screen.']
+});
+Object.assign(evidence['Runtime & pacing'].negative, {
+ [lbAnh]:['summary','They felt the pacing was fast and loose in the English version.']
+});
+Object.assign(evidence['Action & choreography'].positive, {
+ [lbAnh]:['summary','They praised the action’s scale in the English version.']
+});
+
 render();
 renderSources();
 </script>
