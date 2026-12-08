@@ -5366,6 +5366,18 @@ Object.assign(evidence['Songs'].positive, {
  [travisField]:['summary','They singled out “Mangala Vanname” as especially epic.']
 });
 
+// Newly surfaced firsthand Sacnilk reader review, posted 7 December 2026.
+const jigarC = 'Jigar C. (Sacnilk)';
+sources.push([jigarC,'Sacnilk reader review · firsthand audience feedback · posted 7 December 2026 · version not stated','https://www.sacnilk.com/movie/ramayana_part_1_2026']);
+data.find(x=>x.topic==='VFX overall').positive.push(jigarC);
+data.find(x=>x.topic==='VFX overall').negative.push(jigarC);
+Object.assign(evidence['VFX overall'].positive, {
+ [jigarC]:['summary','They described the visuals as a great experience.']
+});
+Object.assign(evidence['VFX overall'].negative, {
+ [jigarC]:['summary','They felt the VFX stumbled a little in places, while saying the flaws were not extensive.']
+});
+
 render();
 renderSources();
 </script>
