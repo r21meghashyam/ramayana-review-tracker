@@ -5354,6 +5354,18 @@ Object.assign(evidence['Sai Pallavi as Sita'].negative, {
  [govindSuseel]:['summary','They were not persuaded by Sai Pallavi as Sita.']
 });
 
+// Newly surfaced firsthand Reddit audience review, posted 8 December 2026.
+const travisField = 'TravisField_ (Reddit)';
+sources.push([travisField,'Reddit · firsthand audience review after two viewings · posted 8 December 2026 · version not stated','https://www.reddit.com/r/kollywood/comments/1yf3q0w/why_did_this_sub_didnt_like_ramayana_pt_1first/']);
+data.find(x=>x.topic==='Background score').positive.push(travisField);
+data.find(x=>x.topic==='Songs').positive.push(travisField);
+Object.assign(evidence['Background score'].positive, {
+ [travisField]:['summary','They said the music felt epic, especially Rama’s theme.']
+});
+Object.assign(evidence['Songs'].positive, {
+ [travisField]:['summary','They singled out “Mangala Vanname” as especially epic.']
+});
+
 render();
 renderSources();
 </script>
