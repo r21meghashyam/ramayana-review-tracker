@@ -5457,6 +5457,14 @@ Object.assign(evidence['Action & choreography'].positive, {
  [lbAnh]:['summary','They praised the action’s scale in the English version.']
 });
 
+// Newly surfaced firsthand Rotten Tomatoes audience review, posted 7 December 2026.
+const francisRT = 'Francis (Rotten Tomatoes)';
+sources.push([francisRT,'Rotten Tomatoes audience review · firsthand, says they saw the film in theaters · posted 7 December 2026 · version not stated','https://www.rottentomatoes.com/m/ramayana_rise_of_a_legend']);
+data.find(x=>x.topic==='Storyline').positive.push(francisRT);
+Object.assign(evidence['Storyline'].positive, {
+ [francisRT]:['summary','They praised the film for weaving questions of justice, righteousness, love and difficult choices into a reflection on humanity, society and culture.']
+});
+
 render();
 renderSources();
 </script>
