@@ -26,7 +26,7 @@
 </head>
 <body>
 <main class="wrap">
-  <div class="eyebrow">Review tracker · Updated 5 December 2026</div>
+  <div class="eyebrow">Review tracker · Updated 9 December 2026</div>
   <h1>What reviewers said about <span>Ramayana</span></h1>
   <p class="intro">A topic-by-topic view of 649 identifiable critics, creators and review channels discussing <em>Ramayana: Rise of a Legend</em>, from the Los Angeles premiere through the India release. Select a topic to see who expressed each opinion.</p>
   <section class="cards" aria-label="Summary"><div class="card"><strong>649</strong><span>reviewers and channels in this sample</span></div><div class="card"><strong>14</strong><span>topics tracked</span></div><div class="card"><strong>427</strong><span>firsthand audience reviews in this sample</span></div></section>
@@ -4945,16 +4945,18 @@ data.find(x=>x.topic==='3D presentation').negative.push(bala2009bala);
 evidence['3D presentation'].negative[bala2009bala]=['quote','i hate watching a movie in 3d'];
 
 
-// Newly verified firsthand reviews found on Reddit and Letterboxd on 3 December 2026.
+// Newly verified firsthand reviews found on Reddit and Letterboxd on 3–9 December 2026.
 const elderberry = 'ElderberryHot2518 (Reddit)';
 const hirak = 'Hirak Jyoti Medhi (Letterboxd)';
 sources.push(
- [elderberry,'Reddit · firsthand audience review after three theatrical viewings, including IMAX · posted 3 December 2026 · version not stated','https://www.reddit.com/r/RamayanaTheFilm/comments/1yb25j7/ramayana_2026_my_final_review_after_watching_it/'],
+ [elderberry,'Reddit · firsthand audience review after three theatrical viewings, including IMAX · cross-posted 9 December 2026 · version not stated','https://www.reddit.com/r/LetterboxdIndian/comments/1yb28gx/ramayana_2026_my_final_review_after_watching_it/'],
  [hirak,'Letterboxd · firsthand audience review · watched and reviewed 3 December 2026 · rated 1.5/5 · version not stated','https://letterboxd.com/hirak/film/ramayana-rise-of-a-legend/']
 );
 for (const [topic,sentiment] of [
  ['Storyline','positive'],['Storyline','negative'],['VFX overall','positive'],['VFX overall','negative'],
- ['Action & choreography','positive'],['Ranbir as Rama','positive'],['Sai Pallavi as Sita','positive']
+ ['Action & choreography','positive'],['Characterisation & character development','positive'],
+ ['Characterisation & character development','negative'],['Runtime & pacing','positive'],
+ ['Ranbir as Rama','positive'],['Yash as Ravana','positive'],['Sai Pallavi as Sita','positive']
 ]) data.find(x=>x.topic===topic)[sentiment].push(elderberry);
 Object.assign(evidence['Storyline'].positive, {
  [elderberry]:['summary','After three theatrical viewings, they called Ram’s final vow a beautiful way to end the film.']
@@ -4971,8 +4973,20 @@ Object.assign(evidence['VFX overall'].negative, {
 Object.assign(evidence['Action & choreography'].positive, {
  [elderberry]:['summary','They called the Ravana–Jatayu battle one of the finest sequences they had seen, praising its execution, visuals and scale.']
 });
+Object.assign(evidence['Characterisation & character development'].positive, {
+ [elderberry]:['summary','They said the cast seemed immersed in their roles and praised performances by Ravi Dubey and Arun Govil, among others.']
+});
+Object.assign(evidence['Characterisation & character development'].negative, {
+ [elderberry]:['summary','They said Rakul Preet did not meet their expectations.']
+});
+Object.assign(evidence['Runtime & pacing'].positive, {
+ [elderberry]:['summary','Although they understood why some viewers might find parts stretched, they personally did not experience much of that.']
+});
 Object.assign(evidence['Ranbir as Rama'].positive, {
  [elderberry]:['summary','They particularly loved Ranbir Kapoor’s performance.']
+});
+Object.assign(evidence['Yash as Ravana'].positive, {
+ [elderberry]:['summary','They also praised Yash’s performance as Ravana.']
 });
 Object.assign(evidence['Sai Pallavi as Sita'].positive, {
  [elderberry]:['summary','They praised Sai Pallavi’s performance.']
