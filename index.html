@@ -5465,6 +5465,33 @@ Object.assign(evidence['Storyline'].positive, {
  [francisRT]:['summary','They praised the film for weaving questions of justice, righteousness, love and difficult choices into a reflection on humanity, society and culture.']
 });
 
+// Newly surfaced firsthand Letterboxd audience reviews, watched 8 December 2026.
+const lbDivyang = 'divyang00010 (Letterboxd)';
+const lbInfamous = 'InfamousEmpire (Letterboxd)';
+sources.push(
+ [lbDivyang,'Letterboxd · firsthand audience review · watched 8 December 2026 · version not stated','https://letterboxd.com/film/ramayana-rise-of-a-legend/reviews/'],
+ [lbInfamous,'Letterboxd · firsthand audience review · watched 8 December 2026 · version not stated','https://letterboxd.com/film/ramayana-rise-of-a-legend/reviews/']
+);
+for (const [topic,sentiment,reviewer] of [
+ ['Storyline','positive',lbDivyang],['VFX overall','positive',lbDivyang],['Runtime & pacing','negative',lbDivyang],
+ ['Storyline','negative',lbInfamous],['Characterisation & character development','negative',lbInfamous]
+]) data.find(x=>x.topic===topic)[sentiment].push(reviewer);
+Object.assign(evidence['Storyline'].positive, {
+ [lbDivyang]:['summary','They praised the story’s explanation of ancient Indian history and its emotion.']
+});
+Object.assign(evidence['VFX overall'].positive, {
+ [lbDivyang]:['summary','They called the VFX among the best in Indian cinema.']
+});
+Object.assign(evidence['Runtime & pacing'].negative, {
+ [lbDivyang]:['summary','They said some action scenes felt sped up and the film’s pace sometimes stopped and then quickened again.']
+});
+Object.assign(evidence['Storyline'].negative, {
+ [lbInfamous]:['summary','They found the narrative structurally formless and thought the ending felt odd.']
+});
+Object.assign(evidence['Characterisation & character development'].negative, {
+ [lbInfamous]:['summary','They felt the lead characters needed more depth.']
+});
+
 render();
 renderSources();
 </script>
