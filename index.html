@@ -7132,6 +7132,36 @@ for (const [topic,sentiment,key,summary] of [
  evidence[topic][sentiment][reviewer]=['summary',summary];
 }
 
+// Newly surfaced Letterboxd audience reviews watched 23–25 December 2026.
+const moreDec25Lb={asswin:'ASSWIN (Letterboxd)',vysyakh:'Vysyakh Ajith (Letterboxd)',prabhnoor:'PrabhnoorKaur7 (Letterboxd)',ikhaleesi:'Ikhaleesi (Letterboxd)',imarshmallow:'iMarshmallow (Letterboxd)'};
+sources.push(
+ [moreDec25Lb.asswin,'Letterboxd · detailed firsthand audience review · watched 25 December 2026 · version not stated','https://letterboxd.com/aswin_kumar_420/film/ramayana-rise-of-a-legend/'],
+ [moreDec25Lb.vysyakh,'Letterboxd · brief firsthand audience review · watched 25 December 2026 · version not stated','https://letterboxd.com/vkajith/film/ramayana-rise-of-a-legend/'],
+ [moreDec25Lb.prabhnoor,'Letterboxd · brief firsthand audience review · watched 25 December 2026 · version not stated','https://letterboxd.com/prabhnoorkaur7/film/ramayana-rise-of-a-legend/'],
+ [moreDec25Lb.ikhaleesi,'Letterboxd · brief firsthand audience review in Indonesian · watched 25 December 2026; paraphrases translated','https://letterboxd.com/ikaannisafatmah/film/ramayana-rise-of-a-legend/'],
+ [moreDec25Lb.imarshmallow,'Letterboxd · brief firsthand audience review · watched 23 December 2026 · version not stated','https://letterboxd.com/imarshmallow/film/ramayana-rise-of-a-legend/']
+);
+for (const [topic,sentiment,key,summary] of [
+ ['VFX overall','positive','asswin','They called the VFX flawless and singled out Jatayu’s animation as seamlessly integrated.'],
+ ['VFX overall','negative','asswin','They said the synthetic look kept reminding them they were watching effects and made it hard to become immersed.'],
+ ['CGI creatures','negative','asswin','They found the other creatures unrealistic and compared them to PS3-era graphics, while making an exception for Jatayu.'],
+ ['Ranbir as Rama','positive','asswin','They found Ranbir convincing as Rama, praising his contained movement and refined expressions.'],
+ ['Ranbir as Rama','negative','asswin','They felt the polished makeup made Rama look too pristine for forest life and battle.'],
+ ['Yash as Ravana','positive','asswin','They praised Yash’s performance and said Ravana’s opening section felt like a standalone film.'],
+ ['Storyline','negative','asswin','They felt the Rama and Sita sections had immature writing, in contrast with Ravana’s more dimensional adaptation.'],
+ ['Storyline','negative','vysyakh','They felt Rama’s sequences looked like a television series, while Ravana’s felt cinematic.'],
+ ['Yash as Ravana','positive','vysyakh','They called Ravana’s sequences “pure cinema.”'],
+ ['Yash as Ravana','positive','prabhnoor','They said they loved Yash’s performance.'],
+ ['Characterisation & character development','positive','prabhnoor','They also praised Ravi Dubey as Lakshman.'],
+ ['Storyline','positive','ikhaleesi','They said Jatayu’s sequence made them cry and praised the character.'],
+ ['Characterisation & character development','positive','ikhaleesi','They described Lakshman as funny, handsome and brave.'],
+ ['Characterisation & character development','positive','imarshmallow','They liked the idea that Ravana’s heads have distinct personalities.']
+]) {
+ const reviewer=moreDec25Lb[key];
+ data.find(x=>x.topic===topic)[sentiment].push(reviewer);
+ evidence[topic][sentiment][reviewer]=['summary',summary];
+}
+
 render();
 renderSources();
 </script>
