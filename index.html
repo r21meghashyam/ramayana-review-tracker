@@ -7106,6 +7106,32 @@ for (const [topic,summary] of [
  evidence[topic].positive[tanyLB]=['summary',summary];
 }
 
+// Additional firsthand Letterboxd audience reviews watched 24 December 2026.
+const dec24Reviews={hrithik:'hrithikpan (Letterboxd)',hrishi:'Hrishi RK (Letterboxd)',shirin:'Shirin090 (Letterboxd)'};
+sources.push(
+ [dec24Reviews.hrithik,'Letterboxd · firsthand audience review · watched 24 December 2026 · version not stated','https://letterboxd.com/hrithikpan/film/ramayana-rise-of-a-legend/'],
+ [dec24Reviews.hrishi,'Letterboxd · firsthand audience rewatch · watched 24 December 2026 · version not stated','https://letterboxd.com/hrish_ee/film/ramayana-rise-of-a-legend/1/'],
+ [dec24Reviews.shirin,'Letterboxd · firsthand audience review · watched 24 December 2026 · version not stated','https://letterboxd.com/shirin090/film/ramayana-rise-of-a-legend/']
+);
+for (const [topic,sentiment,key,summary] of [
+ ['VFX overall','positive','hrithik','They found the visuals genuinely impressive and called the VFX a major improvement over Adipurush.'],
+ ['Storyline','positive','hrithik','They found the film surprisingly enjoyable and entertaining overall.'],
+ ['Ranbir as Rama','positive','hrithik','They praised Ranbir Kapoor’s performance as Rama.'],
+ ['Yash as Ravana','positive','hrithik','They said Yash stole the show as Ravana.'],
+ ['Characterisation & character development','positive','hrithik','They also praised Ravi Dubey’s performance as Lakshman.'],
+ ['Sai Pallavi as Sita','negative','hrithik','They felt Sai Pallavi’s performance could have been stronger than it was.'],
+ ['Storyline','negative','hrishi','They called the writing poor and said the Rama and Sita portions felt immature.'],
+ ['VFX overall','positive','hrishi','They called the VFX the best by Indian standards and singled out the ten-headed Ravana visualisation.'],
+ ['Yash as Ravana','positive','hrishi','They called Yash brilliant as Ravana.'],
+ ['VFX overall','negative','shirin','They said the VFX often felt strange and the forest scenes looked fake.'],
+ ['VFX overall','positive','shirin','They felt the Ravana scenes were strong enough to make up for weaker effects elsewhere.'],
+ ['Yash as Ravana','positive','shirin','They especially praised the Ravana scenes.']
+]) {
+ const reviewer=dec24Reviews[key];
+ data.find(x=>x.topic===topic)[sentiment].push(reviewer);
+ evidence[topic][sentiment][reviewer]=['summary',summary];
+}
+
 render();
 renderSources();
 </script>
