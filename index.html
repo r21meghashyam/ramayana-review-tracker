@@ -7162,6 +7162,17 @@ for (const [topic,sentiment,key,summary] of [
  evidence[topic][sentiment][reviewer]=['summary',summary];
 }
 
+// Newly surfaced Letterboxd audience review, published 25 December 2026.
+const lisaLB='lisalikescinema (Letterboxd)';
+sources.push([lisaLB,'Letterboxd · firsthand audience review · watched in theatres with family · 25 December 2026','https://letterboxd.com/lisalikescinema/film/ramayana-rise-of-a-legend/']);
+for (const [topic,summary] of [
+ ['Storyline','They said a family member left the screening feeling educated by the film.'],
+ ['Yash as Ravana','They said they left the theatre a Ravana fan.']
+]) {
+ data.find(x=>x.topic===topic).positive.push(lisaLB);
+ evidence[topic].positive[lisaLB]=['summary',summary];
+}
+
 render();
 renderSources();
 </script>
