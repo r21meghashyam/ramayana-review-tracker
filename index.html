@@ -7094,6 +7094,18 @@ for (const [topic,sentiment,key,summary] of [
  evidence[topic][sentiment][reviewer]=['summary',summary];
 }
 
+// Newly surfaced firsthand Letterboxd audience review, published 25 December 2026.
+const tanyLB='Tany007 (Letterboxd)';
+sources.push([tanyLB,'Letterboxd · firsthand audience review · watched 25 December 2026 · version not stated','https://letterboxd.com/tany007/film/ramayana-rise-of-a-legend/']);
+for (const [topic,summary] of [
+ ['Storyline','They called the film beautiful and impactful, saying it made them cry.'],
+ ['Sai Pallavi as Sita','They praised Sai Pallavi’s performance as Sita.'],
+ ['Characterisation & character development','They praised Ravi Dubey’s performance as Lakshman.']
+]) {
+ data.find(x=>x.topic===topic).positive.push(tanyLB);
+ evidence[topic].positive[tanyLB]=['summary',summary];
+}
+
 render();
 renderSources();
 </script>
